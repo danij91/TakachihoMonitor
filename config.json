@@ -1,0 +1,11 @@
+{
+  "_comment": "타카치호 보트 예약 모니터링 설정",
+  "check_interval_seconds": 60,
+  "lookahead_days": 14,
+  "ntfy_topic": "",
+  "targets": [
+    {
+      "date": "2026-05-08"
+    }
+  ]
+}
